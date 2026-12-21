@@ -1,0 +1,63 @@
+
+  BE -> C:\Users\DEPORTE\Desktop\Proyecto Just-Cordero\Proyecto-CarWash-master\BE\bin\Debug\CarWash.BE.dll
+  MPP -> C:\Users\DEPORTE\Desktop\Proyecto Just-Cordero\Proyecto-CarWash-master\MPP\bin\Debug\MPP.dll
+  DAL -> C:\Users\DEPORTE\Desktop\Proyecto Just-Cordero\Proyecto-CarWash-master\DAL\bin\Debug\DAL.dll
+  BLL -> C:\Users\DEPORTE\Desktop\Proyecto Just-Cordero\Proyecto-CarWash-master\BLL\bin\Debug\BLL.dll
+  GUI -> C:\Users\DEPORTE\Desktop\Proyecto Just-Cordero\Proyecto-CarWash-master\GUI\bin\Debug\GUI.exe
+OK conexión leída desde App.config
+OK conexión master conserva servidor y autenticación
+OK conexión real con CarWashDB sin modificar datos
+OK CUIT con y sin guiones
+OK CUIT inválido rechazado: null
+OK CUIT inválido rechazado: 
+OK CUIT inválido rechazado: 20-12345678-7
+OK CUIT inválido rechazado: 20-123456786
+OK CUIT inválido rechazado: 2012345678-6
+OK CUIT inválido rechazado: 00000000000
+OK CUIT inválido rechazado: 20-12345678-X
+OK CUIT inválido rechazado: ２０１２３４５６７８６
+OK CUIT inválido rechazado: 20123456786
+X
+OK XML conserva acentos y caracteres escapados
+OK XML exportado cumple el XSD de clientes
+OK ModificarXML reemplaza los datos correctamente
+OK importación compatible con XML previo y teléfono omitido
+OK XSD rechaza DNI inválido antes de importar
+OK XML genérico funciona con otro tipo
+OK ModificarXML exige archivo existente
+OK XML rechaza objeto nulo
+OK error de escritura conserva archivo anterior
+OK tipo no serializable se rechaza sin reemplazar el destino
+OK fallo de serialización conserva el XML anterior
+OK fallo de serialización no deja temporales
+OK XML bloquea DTD y entidades externas
+OK XML mal formado informa error
+OK email opcional vacío válido
+OK entrada inválida se marca rosada
+OK entrada corregida recupera color original
+OK control de texto admite la regla CUIT
+OK campo obligatorio vacío se marca al validar
+OK limpiar restaura el estado inicial
+OK Dni inválido
+OK Dni válido
+OK Nombre inválido
+OK Nombre válido
+OK Patente inválido
+OK Patente válido
+OK Telefono inválido
+OK Telefono válido
+OK hover crece exactamente 100 px en ambos ejes y pasa a rojo
+OK salir restaura tamaño posición y verde sin crecimiento acumulado
+OK hover crece exactamente 100 px en ambos ejes y pasa a rojo
+OK salir restaura tamaño posición y verde sin crecimiento acumulado
+OK hover crece exactamente 100 px en ambos ejes y pasa a rojo
+OK salir restaura tamaño posición y verde sin crecimiento acumulado
+OK deshabilitar detiene y restablece animación
+OK btnExportarXml expandido cabe dentro del formulario
+OK btnExportarXml no tapa grilla ni formulario
+OK btnImportarXml expandido cabe dentro del formulario
+OK btnImportarXml no tapa grilla ni formulario
+TOTAL: 52 comprobaciones correctas
+OK error claro ante configuración faltante
+OK cambiar configuración cambia servidor sin recompilar
+Todas las comprobaciones terminaron correctamente.

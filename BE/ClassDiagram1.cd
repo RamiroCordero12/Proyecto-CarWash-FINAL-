@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CarWash.BE.Bitacora.RegistroBitacoraBE" Collapsed="true">
+    <Position X="0.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQAAAAAAAAEAAIAIAAAAIAAAAAAAIAACAAAAAQ=</HashCode>
+      <FileName>Bitacora\RegistroBitacoraBE.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.PaqueteServicio" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="0.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEQAAAQAAAHABAAgAAAAAAAAAAACEAgAAAAAAA=</HashCode>
+      <FileName>Composite - Servicio lavado\PaqueteServicio.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="CarWash.BE.ServiIndividual" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="4.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAAAAAAAAGAAAAgAARAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Composite - Servicio lavado\ServiIndividual.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="CarWash.BE.Usuario" Collapsed="true">
+    <Position X="8.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAQACCAAAAIEAAAAgABAAAAAAgAAAIAAAAAAAAA=</HashCode>
+      <FileName>Usuario\Usuario.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Sedan" Collapsed="true">
+    <Position X="8.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAgAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Vehiculo\Sedan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.SUV_Camioneta" Collapsed="true">
+    <Position X="10.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAgAAAAgAAAAAAAAQAAAAAAAAAAAEAAAAAAAAAAgAQ=</HashCode>
+      <FileName>Vehiculo\SUV_Camioneta.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Vehiculo" Collapsed="true">
+    <Position X="9.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABAAgAAAgAQEAQAAAAAAAAEAAEAAAAAAggAAABQ=</HashCode>
+      <FileName>Vehiculo\Vehiculo.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="CarWash.BE.Alertaentrega" Collapsed="true">
+    <Position X="10.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAABAAAAAAIAAAAAAAAAAEAEAACAAAAAAAggAAEAA=</HashCode>
+      <FileName>Alertaentrega.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Cliente" Collapsed="true">
+    <Position X="6.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAgAAAAAEAAAAAAAAAAgAAAAA=</HashCode>
+      <FileName>Cliente.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.ConsumoInsumo" Collapsed="true">
+    <Position X="4.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAEAAAABAAAAAAAAAAAAAAAACIAAAAAABAEAAAA=</HashCode>
+      <FileName>ConsumoInsumo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.EstadisticaFacturacionDiaria" Collapsed="true">
+    <Position X="8.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAACBAAA=</HashCode>
+      <FileName>EstadisticaFacturacionDiaria.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.EstadisticaServicioMes" Collapsed="true">
+    <Position X="6.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAIEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EstadisticaServicioMes.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Familia" Collapsed="true">
+    <Position X="4.5" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAIEEAAAAAAAAAAAAAAAAAAAAAAACAEA=</HashCode>
+      <FileName>Familia.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Hoja" Collapsed="true">
+    <Position X="8.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAgFAAAAAAAAAAAAACAAAAAAAAAAAAA=</HashCode>
+      <FileName>Hoja.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Insumo" Collapsed="true">
+    <Position X="6.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAQABAAAEAAAAkAAQgAAAAAAAAAAAIQAAAAA=</HashCode>
+      <FileName>Insumo.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Operador" Collapsed="true">
+    <Position X="11.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEABAAAAAAAAAAEAAAAgAAAAgAAAAAIAAAABAAAAAg=</HashCode>
+      <FileName>Operador.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Rol" Collapsed="true">
+    <Position X="2.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAAAAACAAAAAAEAAEAAAAAAAAAAABAAAAEAAAAAAA=</HashCode>
+      <FileName>Rol.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CarWash.BE.Turno" Collapsed="true">
+    <Position X="6.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AhAABQCAABQAgAAEIAAAIiEQgEAACAAAAAAAIgAAAAg=</HashCode>
+      <FileName>Turno.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="CarWash.BE.TurnoEventArgs" Collapsed="true">
+    <Position X="0.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA=</HashCode>
+      <FileName>TurnoEventArgs.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="CarWash.BE.IComponenteServicio" Collapsed="true">
+    <Position X="2.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACAAAAAAAAAAAAAAAACAAAAAAAAAA=</HashCode>
+      <FileName>Composite - Servicio lavado\IComponenteServicio.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="CarWash.BE.IABM&lt;T, Tkey&gt;" Collapsed="true">
+    <Position X="2.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAEQAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IABM.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Interface Name="CarWash.BE.IIdiomaObserver" Collapsed="true">
+    <Position X="10.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>IIdiomaObserver.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Enum Name="CarWash.BE.Bitacora.Criticidad" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Bitacora\Criticidad.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="CarWash.BE.EstadoOperador" Collapsed="true">
+    <Position X="4.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAACAAAAAAAA=</HashCode>
+      <FileName>EstadoOperador.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="CarWash.BE.EstadoTurno" Collapsed="true">
+    <Position X="2.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAACACAEAACAAAAQAAAAAAAAAAAAAAQA=</HashCode>
+      <FileName>EstadoTurno.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
